@@ -48,6 +48,7 @@ A collection of tools, datasets and resources on Bangla computing. This list was
  - [Bangla Synthetic License Plates Dataset](https://github.com/zabir-nabil/bangla-synthetic-license-plates) (Zabir Al Nazi)
  - [Bengali Speech Dataset](https://commonvoice.mozilla.org/bn/datasets) (Common Voice, Mozilla)
  - [MediBeng Synthetic Code-Mixed Bengali-English Speech Dataset (GitHub)](https://github.com/pr0mila/ParquetToHuggingFace) | [MediBeng Synthetic Code-Mixed Bengali-English Speech Dataset (Hugging Face)](https://huggingface.co/datasets/pr0mila-gh0sh/MediBeng) (Promila Ghosh)
+ - [Bangla Airport Names with Banglish Spellings](https://github.com/mumullickm/bangladesh-travel-data) (ayroam, Dhaka)
 
 ## NLP Tools, Scripts and Utilities (also Projects)
 ### NLP Tools

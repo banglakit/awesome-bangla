@@ -11,6 +11,7 @@ A collection of tools, datasets and resources on Bangla computing. This list was
   - [Rokeya Keyboard Layout](https://github.com/MythicAngel/rokeya-keyboard-layout)
   - Borno Keyboard ([Windows](https://codepotro.com/borno), [Android](https://codepotro.com/borno-android))
   - [Probhat Keyboard for Mac OSX](https://github.com/bdeshi/probhat-mac-osx)
+  - [Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard) ([Android](https://getnokshi.asf.run/)) - A free, ad-free Bangla keyboard with phonetic, Jatiya and Probhat layouts, glide typing, themes, GIFs and voice typing.
 ### Libraries
   - Avro Phonetic Library ([JavaScript](https://github.com/torifat/jsAvroPhonetic), [Go](https://github.com/sadlil/go-avro-phonetic), [C++](https://github.com/mominul/cppAvroPhonetic))
   - [ইউনিভার্সাল কিবোর্ড সফটওয়্যার ‘ইউবোর্ড’ / UBoard](https://bangla.gov.bd/uboard/) [bangla.gov.bd]
